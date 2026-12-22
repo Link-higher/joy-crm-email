@@ -1,6 +1,6 @@
 {
-    "version": "1.10.0",
-    "sha256": "f691f3dbef4306837b5c2d418359c3a53d4dc1e2cd16ec78d3f461f3409014bb",
-    "sig": "cNbXvm9bKK9w6VBl6TKXy2Z6eCwwfir/uIZsMIATh5vLjxDR8TYb77u72mcXYcrFgiRKeM1M1YdpHmY8iA2LAw==",
-    "notes": "New marketplace websites can now be announced to your list by themselves, with a link to your full website list."
+    "version": "1.10.1",
+    "sha256": "24da9bce38c6b6e058207f08444bef8222823f10a74abcd17cbe7a69f9e4af09",
+    "sig": "0l1ojqumLfIA8U9icyjU1FGmrdQMFkuPDDLWxiceoYMGyL0FpssUrVWDn+lY6hZLonNqhtP8RtXpVQORw4PxAQ==",
+    "notes": "Unknown DA or DR is left out of the announcement."
 }
