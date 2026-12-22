@@ -1,6 +1,6 @@
 {
-    "version": "1.10.1",
-    "sha256": "24da9bce38c6b6e058207f08444bef8222823f10a74abcd17cbe7a69f9e4af09",
-    "sig": "0l1ojqumLfIA8U9icyjU1FGmrdQMFkuPDDLWxiceoYMGyL0FpssUrVWDn+lY6hZLonNqhtP8RtXpVQORw4PxAQ==",
-    "notes": "Unknown DA or DR is left out of the announcement."
+    "version": "1.11.0",
+    "sha256": "5205b653c04931b2310e9a0fe829893e173dd4212995fc86b59d75b1dcde3124",
+    "sig": "3W1Wmx+c5RkrA/VqTcdqobSveie7UYvKWSw5OKGs8k+HZNT63PLvetXUhBxUTSVr9NS43J//D5ZvSx4ba1i5DQ==",
+    "notes": "New design for the announcement of new websites."
 }
