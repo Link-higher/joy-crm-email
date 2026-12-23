@@ -1,6 +1,6 @@
 {
-    "version": "1.12.1",
-    "sha256": "032459441d650181cdc9c60043f6cb962bf3763b0c6d55f58d79a066bd55f944",
-    "sig": "cx5uBB+xmWehw9QEoTHueoSVH5R7iMEu/nquyjglSS5ss+M+NpneWstoSo9Q3GJfeG++dsulkcuoFzmVZ/HiCA==",
-    "notes": "CRM menu tidied: every item on its own line."
+    "version": "1.13.0",
+    "sha256": "8ccaad724b1a5684754589e4177d6af32765fc6f91d4c66b7e2274baad602ce3",
+    "sig": "I3AKhWJDPDfdVXNoRzQ0AfuqTjumdkERTkUHwgKljllgajrEricJ1q1qld7V9k7AduekT3n7Ig4LCt5J2753BQ==",
+    "notes": "AI reply now asks what you want to say, in Bangla or English, typed or spoken."
 }
