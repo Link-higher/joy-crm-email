@@ -1,6 +1,6 @@
 {
-    "version": "1.13.2",
-    "sha256": "01425c66c6f5072b7e5242814aa5d3e17b98458e2d2d96ecf38247e8b2218f9f",
-    "sig": "7RgTsnG0jN9/DYXfOtUUeEAb8ygNjwJVafE+OoO58O70aYVbtOKL1B747Is+L2pfzSNLNH0PXQc+20S+E/hhBA==",
-    "notes": "Replies to website notices now go to the publisher or customer, not back to us."
+    "version": "1.14.0",
+    "sha256": "bdb6eeb9714eff66f69c958f7d63e02a39d958e616b53cd5438a7d18148d7ce3",
+    "sig": "XrIU+l+Olc0YtJDcKqiy86Z6iwTsYq9VD9PGwv5/g3GDq74PDEO0/tKfsPzlYwUo6M9/NCexo3bHYZ0J0W2uCQ==",
+    "notes": "Invoices and payment confirmations are emailed from payment@."
 }
