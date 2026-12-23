@@ -1,6 +1,6 @@
 {
-    "version": "1.14.1",
-    "sha256": "1b2e6957f2a871864fbfcfd5dc4a2e449055746feeaa0e10d00e9cfba0196bff",
-    "sig": "J/507ubIWLVFrn2fo8BbHV5UUTp2VsOcFny5Ifb8jMCHlIMeQ4DA5PT0LIgkWvnTLj6bsI+Xn7CwhpsuIpfpCg==",
-    "notes": "Invoices and payment confirmations are emailed from payment@."
+    "version": "1.14.2",
+    "sha256": "08e4efaae80955a6c5a4d86416cbfabcf5bb7bfd6cb891ba55f75313b972a294",
+    "sig": "P5YI5YZzG0jtjZurDY7v569RpYpYJx1qwDtXC77nQHHcX4i46SVwnQao4CZz7wVeB4DmKHRitbdLc9pKwC7bAQ==",
+    "notes": "Invoices open inside the CRM and are gone from the WordPress menu."
 }
