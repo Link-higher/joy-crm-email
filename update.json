@@ -1,6 +1,6 @@
 {
-    "version": "1.14.2",
-    "sha256": "08e4efaae80955a6c5a4d86416cbfabcf5bb7bfd6cb891ba55f75313b972a294",
-    "sig": "P5YI5YZzG0jtjZurDY7v569RpYpYJx1qwDtXC77nQHHcX4i46SVwnQao4CZz7wVeB4DmKHRitbdLc9pKwC7bAQ==",
-    "notes": "Invoices open inside the CRM and are gone from the WordPress menu."
+    "version": "1.15.0",
+    "sha256": "460943474cdd0f8c0a005712bf11d84aee2e011b5e27b9f08b2aee5e57cd7f64",
+    "sig": "M0jvMVrHToSxbafQ+VIsx82W2R8Awv4NfuT857mKSHZe0x8g+H3091au83k1acwSCSkA11hScb8Q0kewJ88eCw==",
+    "notes": "Order emails leave from order@, money emails from payment@."
 }
