@@ -1,6 +1,6 @@
 {
-    "version": "1.13.1",
-    "sha256": "f84f710c7b9ac0ea0b77b74cb65406fd55c51b9d9ca18aaddd4ebb5f23183709",
-    "sig": "5qQbZtd5+q9FjknXqKSr7703rM6DUM6iWbZtBXRqGEOMLj4CgBeRn4JkSZ9oh3V0fwplBeTIVORFpci0FCswBQ==",
-    "notes": "AI reply asks what you want to say. No double closing line."
+    "version": "1.13.2",
+    "sha256": "01425c66c6f5072b7e5242814aa5d3e17b98458e2d2d96ecf38247e8b2218f9f",
+    "sig": "7RgTsnG0jN9/DYXfOtUUeEAb8ygNjwJVafE+OoO58O70aYVbtOKL1B747Is+L2pfzSNLNH0PXQc+20S+E/hhBA==",
+    "notes": "Replies to website notices now go to the publisher or customer, not back to us."
 }
