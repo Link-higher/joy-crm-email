@@ -1,6 +1,6 @@
 {
-    "version": "1.15.0",
-    "sha256": "460943474cdd0f8c0a005712bf11d84aee2e011b5e27b9f08b2aee5e57cd7f64",
-    "sig": "M0jvMVrHToSxbafQ+VIsx82W2R8Awv4NfuT857mKSHZe0x8g+H3091au83k1acwSCSkA11hScb8Q0kewJ88eCw==",
-    "notes": "Order emails leave from order@, money emails from payment@."
+    "version": "1.16.0",
+    "sha256": "2c608cdbeeadf67c86f05945e4b9caa3e58dc092d4ea7227f83c3204e9142953",
+    "sig": "FQoxjBEjvm/loHazVmsTB+WguQz4iGBT1UQX3lh66ttFUw/vzR45gcPnIJoXyIXomkAZ8JzD5KHfgUojWNbOCQ==",
+    "notes": "Order and publisher notices are taken out of Junk by themselves."
 }
