@@ -1,6 +1,6 @@
 {
-    "version": "1.13.0",
-    "sha256": "8ccaad724b1a5684754589e4177d6af32765fc6f91d4c66b7e2274baad602ce3",
-    "sig": "I3AKhWJDPDfdVXNoRzQ0AfuqTjumdkERTkUHwgKljllgajrEricJ1q1qld7V9k7AduekT3n7Ig4LCt5J2753BQ==",
-    "notes": "AI reply now asks what you want to say, in Bangla or English, typed or spoken."
+    "version": "1.13.1",
+    "sha256": "f84f710c7b9ac0ea0b77b74cb65406fd55c51b9d9ca18aaddd4ebb5f23183709",
+    "sig": "5qQbZtd5+q9FjknXqKSr7703rM6DUM6iWbZtBXRqGEOMLj4CgBeRn4JkSZ9oh3V0fwplBeTIVORFpci0FCswBQ==",
+    "notes": "AI reply asks what you want to say. No double closing line."
 }
