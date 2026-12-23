@@ -1,6 +1,6 @@
 {
-    "version": "1.14.0",
-    "sha256": "bdb6eeb9714eff66f69c958f7d63e02a39d958e616b53cd5438a7d18148d7ce3",
-    "sig": "XrIU+l+Olc0YtJDcKqiy86Z6iwTsYq9VD9PGwv5/g3GDq74PDEO0/tKfsPzlYwUo6M9/NCexo3bHYZ0J0W2uCQ==",
+    "version": "1.14.1",
+    "sha256": "1b2e6957f2a871864fbfcfd5dc4a2e449055746feeaa0e10d00e9cfba0196bff",
+    "sig": "J/507ubIWLVFrn2fo8BbHV5UUTp2VsOcFny5Ifb8jMCHlIMeQ4DA5PT0LIgkWvnTLj6bsI+Xn7CwhpsuIpfpCg==",
     "notes": "Invoices and payment confirmations are emailed from payment@."
 }
