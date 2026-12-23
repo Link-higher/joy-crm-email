@@ -1,6 +1,6 @@
 {
-    "version": "1.12.0",
-    "sha256": "2dceebd1f127bb22a4b2f76db230292c873a8ef2f3d42dc3b3dae9f784deea06",
-    "sig": "lgKn3cvmN2Z6hkICx1gSPCLiQKwLND9sJ+xSH01/q+Psl6TQKL5/V9Rob/EGO48bEbjjzRv8bcHdIcHsR55kCw==",
-    "notes": "Inquiries, Support chat, accounts and approvals now open inside the CRM."
+    "version": "1.12.1",
+    "sha256": "032459441d650181cdc9c60043f6cb962bf3763b0c6d55f58d79a066bd55f944",
+    "sig": "cx5uBB+xmWehw9QEoTHueoSVH5R7iMEu/nquyjglSS5ss+M+NpneWstoSo9Q3GJfeG++dsulkcuoFzmVZ/HiCA==",
+    "notes": "CRM menu tidied: every item on its own line."
 }
