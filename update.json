@@ -1,6 +1,6 @@
 {
-    "version": "1.16.0",
-    "sha256": "2c608cdbeeadf67c86f05945e4b9caa3e58dc092d4ea7227f83c3204e9142953",
-    "sig": "FQoxjBEjvm/loHazVmsTB+WguQz4iGBT1UQX3lh66ttFUw/vzR45gcPnIJoXyIXomkAZ8JzD5KHfgUojWNbOCQ==",
-    "notes": "Order and publisher notices are taken out of Junk by themselves."
+    "version": "1.17.0",
+    "sha256": "cce071a07b2149b13c2f18e3aaa1586b77b739d47d1a4340b8e898e67f28612f",
+    "sig": "5/xAdP8AyMjw53z7YCgt7QdNF276HtnNfa2xPGtT1Ryr8eZdmhC1efWfTtLxqwlElrp7yjROx0myz76M5sJBAA==",
+    "notes": "Adds a Cloudflare spam check for the log in, create account and contact forms (Email > Spam check). It stays off until keys are added."
 }
