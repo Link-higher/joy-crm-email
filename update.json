@@ -1,6 +1,6 @@
 {
-    "version": "1.17.0",
-    "sha256": "cce071a07b2149b13c2f18e3aaa1586b77b739d47d1a4340b8e898e67f28612f",
-    "sig": "5/xAdP8AyMjw53z7YCgt7QdNF276HtnNfa2xPGtT1Ryr8eZdmhC1efWfTtLxqwlElrp7yjROx0myz76M5sJBAA==",
-    "notes": "Adds a Cloudflare spam check for the log in, create account and contact forms (Email > Spam check). It stays off until keys are added."
+    "version": "1.17.1",
+    "sha256": "817526b7e8b83a69b716277e5d0c9531322b2054c841ee4bf5391889cdeeb65d",
+    "sig": "7LoAL+DdQkZa9wT9oTAacnw+RScdfelgwLR/4z2q4zKT/6OlZ71OADdWF0JJwtFaEV+NWS+1xMwGOSS6YPINAQ==",
+    "notes": "The spam check now also covers the Get a quote form, and saved pages are refreshed when it is switched on or off."
 }
