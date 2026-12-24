@@ -1,6 +1,6 @@
 {
-    "version": "1.17.1",
-    "sha256": "817526b7e8b83a69b716277e5d0c9531322b2054c841ee4bf5391889cdeeb65d",
-    "sig": "7LoAL+DdQkZa9wT9oTAacnw+RScdfelgwLR/4z2q4zKT/6OlZ71OADdWF0JJwtFaEV+NWS+1xMwGOSS6YPINAQ==",
-    "notes": "The spam check now also covers the Get a quote form, and saved pages are refreshed when it is switched on or off."
+    "version": "1.18.0",
+    "sha256": "6d11159f5ec324352772a718a5b4d471685af418c92937cb064d642234649571",
+    "sig": "AZhChugFGxU1QQEkYFpcd/NjlmYjGWCkiO/C6FfLgjVxopqNPnk6vBgiJJlbTyzxJoAl6l9YNYU2LvoLiN39Cg==",
+    "notes": "Automatic replies: plain price questions are answered, the word payment alone no longer stops them, and people who offer to sell us placements are asked once to open a publisher account."
 }
