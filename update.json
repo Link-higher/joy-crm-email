@@ -1,6 +1,6 @@
 {
-    "version": "1.18.0",
-    "sha256": "6d11159f5ec324352772a718a5b4d471685af418c92937cb064d642234649571",
-    "sig": "AZhChugFGxU1QQEkYFpcd/NjlmYjGWCkiO/C6FfLgjVxopqNPnk6vBgiJJlbTyzxJoAl6l9YNYU2LvoLiN39Cg==",
-    "notes": "Automatic replies: plain price questions are answered, the word payment alone no longer stops them, and people who offer to sell us placements are asked once to open a publisher account."
+    "version": "1.18.1",
+    "sha256": "9dfb8eef3580866c7c98b6967fd8ee2087ce19c4d41359aec0003e0930952c4c",
+    "sig": "ZqiWAcsTddP2Wj7IG9QZWpqXzxhTtRiBCtHXT/Xr8AOBY24t9fhuyy2qvCYd0fpjEdQKv2LMhNI0pOxgUu3WAQ==",
+    "notes": "Invoices paid with PayPal are now marked as a digital service. The tracking number box is replaced by a Digital service (no shipping) note."
 }
