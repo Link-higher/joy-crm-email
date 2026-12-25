@@ -1,6 +1,6 @@
 {
-    "version": "1.19.1",
-    "sha256": "971b1fd9599b7790f09f00ef983a3dfbba761a431d0baffad328059625219532",
-    "sig": "Uw3JCzyhKnoeYANNMQsPNZStep2U20cqiyzHAA81ObXoYv5lGtz0rQUTr561d//O/G2bluZYIbXR6jJN3PFiBQ==",
+    "version": "1.19.2",
+    "sha256": "19d0af173d9d1437a3989f9114c3259873f1284e959f8eaf8e495a878046bf3a",
+    "sig": "zWzF+cMuw8EtRfx1PbAYWLO4F8agGh3SrL+1SXFxETgUEKQA871gOBkoqMAw7A8LujPaPV83vqylwKOM7CktDg==",
     "notes": "The mailbox dropdown is now on the left, with the folders under it and a settings button beside it."
 }
