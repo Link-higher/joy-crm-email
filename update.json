@@ -1,6 +1,6 @@
 {
-    "version": "1.18.2",
-    "sha256": "a1199aa3ab5e85178293cef1a6c63baac6fb9c33cd9e504fcb52b84bef456ade",
-    "sig": "MNulQ3Ubar+GcI3W8Elqg9dCeRsjHAcQozfyeQueo46kALo3zB4WWrM3HWI9++tOFyHR//s6dO+OrRAd6rQ7Aw==",
-    "notes": "The Order - Team label from Gmail is no longer shown in the folder row. Its emails stay in Gmail."
+    "version": "1.19.0",
+    "sha256": "7daa16419ea30ac9cad92d177f1ff91aa04ae697b126725d3112d83c67643c65",
+    "sig": "wYSwmfroT6NDWVUAneIcVobAIuRJLgR/SeRDqqpvzC1e5KQO5nefIbp68Le0Zxv3e5HQrzoky+w79L7foKwOCg==",
+    "notes": "Mailboxes are listed on the left, each with its own settings. All other settings are inside those settings."
 }
