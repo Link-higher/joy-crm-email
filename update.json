@@ -1,6 +1,6 @@
 {
-    "version": "1.18.1",
-    "sha256": "9dfb8eef3580866c7c98b6967fd8ee2087ce19c4d41359aec0003e0930952c4c",
-    "sig": "ZqiWAcsTddP2Wj7IG9QZWpqXzxhTtRiBCtHXT/Xr8AOBY24t9fhuyy2qvCYd0fpjEdQKv2LMhNI0pOxgUu3WAQ==",
-    "notes": "Invoices paid with PayPal are now marked as a digital service. The tracking number box is replaced by a Digital service (no shipping) note."
+    "version": "1.18.2",
+    "sha256": "a1199aa3ab5e85178293cef1a6c63baac6fb9c33cd9e504fcb52b84bef456ade",
+    "sig": "MNulQ3Ubar+GcI3W8Elqg9dCeRsjHAcQozfyeQueo46kALo3zB4WWrM3HWI9++tOFyHR//s6dO+OrRAd6rQ7Aw==",
+    "notes": "The Order - Team label from Gmail is no longer shown in the folder row. Its emails stay in Gmail."
 }
