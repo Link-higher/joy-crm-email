@@ -1,6 +1,6 @@
 {
-    "version": "1.19.0",
-    "sha256": "7daa16419ea30ac9cad92d177f1ff91aa04ae697b126725d3112d83c67643c65",
-    "sig": "wYSwmfroT6NDWVUAneIcVobAIuRJLgR/SeRDqqpvzC1e5KQO5nefIbp68Le0Zxv3e5HQrzoky+w79L7foKwOCg==",
-    "notes": "Mailboxes are listed on the left, each with its own settings. All other settings are inside those settings."
+    "version": "1.19.1",
+    "sha256": "971b1fd9599b7790f09f00ef983a3dfbba761a431d0baffad328059625219532",
+    "sig": "Uw3JCzyhKnoeYANNMQsPNZStep2U20cqiyzHAA81ObXoYv5lGtz0rQUTr561d//O/G2bluZYIbXR6jJN3PFiBQ==",
+    "notes": "The mailbox dropdown is now on the left, with the folders under it and a settings button beside it."
 }
